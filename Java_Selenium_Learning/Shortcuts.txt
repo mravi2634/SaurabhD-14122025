@@ -1,0 +1,14 @@
+Type syso - ctl + spacebar + enter --> prints system.out.println
+
+ctrl + s --> save the file
+
+ctrl + shift + s ---- > save all files
+
+type main - ctrl + spacebar + enter ---- > creates main method
+
+shift + ctrl + f -- > to format the code
+
+shift + alt + x, wait and press j --- > To run as java application
+
+
+
